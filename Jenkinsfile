@@ -1,3 +1,4 @@
+// Test du déclenchement automatique par webhook GitHub
 // on va écrire le code du jenkinsfile pour définir le pipeline CI/CD 
 pipeline {
 agent {
